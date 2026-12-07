@@ -1,0 +1,44 @@
+FOOD SPOTTED IN THE FRIDGE
+- Dairy and eggs: Skyr, yogurt, milk, almond milk, eggs, cheese, soft cheese spread
+- Meat and deli items: packaged ham / cold cuts
+- Vegetables: lettuce, leafy greens, tomatoes, cherry tomatoes, bell peppers, carrots, prepared/shredded vegetables
+- Fruit: strawberries, grapes, pineapple, apples, pears
+- Condiments and jars: ketchup, mustard, mayonnaise, pickles, jarred sauces
+- Drinks: orange juice, other juice, water, soft drinks
+
+DINNERS FOR THE NEXT 5 DAYS
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Mild tomato, ham and cheese pasta | 4 | Ham/cold cuts, tomatoes, cheese, milk, lettuce | 25 minutes |
+| Day 2 | Egg and cheese tortilla wraps | 4 | Eggs, cheese, bell peppers, tomatoes, lettuce, yogurt | 20 minutes |
+| Day 3 | Mild chicken and vegetable rice bowls (Nut-free for Sam) | 5 | Tomatoes, bell peppers, lettuce, yogurt | 30 minutes |
+| Day 4 | Ham and egg fried rice | 4 | Ham/cold cuts, eggs, bell peppers | 20 minutes |
+| Day 5 | Cheesy potatoes with ham and yogurt | 4 | Cheese, ham/cold cuts, yogurt, lettuce, tomatoes | 30 minutes |
+
+SHOPPING LIST
+Aisle: Produce
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Potatoes (2 kg) | 1.50 JOD |
+| Onions (1 kg) | 0.65 JOD |
+| Garlic (1 bulb) | 0.25 JOD |
+
+Aisle: Meat
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chicken breast (1 kg) | 6.50 JOD |
+
+Aisle: Dry Goods / Pasta and Rice
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Pasta (500 g) | 1.10 JOD |
+| Rice (1 kg) | 1.40 JOD |
+| Tortilla wraps (1 pack) | 1.75 JOD |
+
+Aisle: Canned and Frozen
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chopped tomatoes (2 cans) | 1.00 JOD |
+| Frozen peas (1 bag) | 0.90 JOD |
+
+Total: 15.05 JOD

@@ -1,0 +1,22 @@
+1. NOTICE PERIOD IN THE LEASE
+The tenancy agreement requires a notice period of three (3) months (Article 6.1 — Notice given by the tenant), given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+- Possible: [yes / no - pending housing_code.txt]
+- Reason(s): Relocation due to employer's headquarters transfer (Lumio moving from Light City to Magrathea) [verify exact wording in housing_code.txt]
+- Article(s) of the Housing Code: [Quote exact article from housing_code.txt]
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in [...] days [verify delivery/receipt rules in housing_code.txt, or 0 days if delivered by hand against signed receipt]
+- Earliest possible departure: in [...] [e.g., 1 month + receipt days if reduced notice applies, or 3 months + receipt days under standard lease terms]
+- Compatible with the move in 5 weeks: [yes / no]
+- Explanation: Under the standard 3-month notice period in Article 6.1, departure without extra rent would only be possible in approximately 3 months (~12-13 weeks), which is not compatible with moving in 5 weeks. If the Housing Code grants a 1-month reduced notice period for job/company relocation, departure would be possible in 1 month (plus receipt delay), which is compatible with moving in 5 weeks (especially if delivered by hand against a signed receipt).
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.2 — Late payment | Any late payment automatically incurs a penalty equal to 10% of the rent per week of delay. | [Article from housing_code.txt] |
+| Section VII — Tenant's obligations (bullet 4) | Requires the tenant to fill in a quarterly condition-of-home form (model VG-27b, in triplicate). | [Article from housing_code.txt] |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings. | [Article from housing_code.txt] |
+| Article 7.5 — Pets | Strictly forbids keeping any pet whatsoever in the home. | [Article from housing_code.txt] |

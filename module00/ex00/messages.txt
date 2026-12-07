@@ -1,0 +1,66 @@
+# MESSAGE 1 – EMAIL TO THE MANAGER
+
+- **Tool used:** ChatGPT (GPT-6)
+
+- **Original prompt:**  
+Write me an email for my boss.
+
+- **Result:**  
+ChatGPT provided a generic professional email template with placeholders for the manager's name, the topic, and the sender's name.
+
+- **Improved prompt:**  
+I work at Lumio, and my manager is Marek. Write a polite, professional email asking how Lumio's move to Magrathea will work. Ask for the confirmed date and exact time of the move, what each employee needs to prepare, which costs and equipment the company will cover, and any other important instructions. Include a clear subject line and organize the questions professionally.
+
+- **Result:**  
+ChatGPT drafted a professional email to Marek with the subject "Clarification Regarding Lumio's Relocation to Magrathea." It included questions about the moving schedule, employee responsibilities, company-covered expenses and equipment, and additional instructions.
+
+- **What made the difference:**  
+Providing the manager's name, company details, relocation context, and specific questions helped generate a relevant, professional, ready-to-send email.
+
+---
+
+# MESSAGE 2 – DINNER IDEA
+
+- **Tool used:** ChatGPT (GPT-6)
+
+- **Original prompt:**  
+Dinner idea.
+
+- **Result:**  
+ChatGPT suggested a creamy chicken pasta recipe with ingredients, preparation steps, and serving suggestions. However, the suggestion was not based on specific household needs or time constraints.
+
+- **Improved prompt:**  
+Suggest one easy, child-friendly dinner for my household of four: two adults and two children. We are in the middle of moving house, with boxes everywhere, so I may be busy and need something quick, simple, and low-effort. Give me a meal that takes about 25 minutes, uses easy-to-find ingredients, serves four, and includes a short ingredient list, simple step-by-step instructions, and one easy side dish.
+
+- **Result:**  
+ChatGPT suggested chicken and cheese quesadillas with crispy potatoes and yogurt dip. It provided ingredients for four people, simple preparation instructions, and time-saving tips such as using pre-cut chicken and frozen potato wedges.
+
+- **What made the difference:**  
+Mentioning the family size, children's needs, moving situation, and limited preparation time helped generate a practical meal suitable for everyday family life.
+
+---
+
+# MESSAGE 3 – EXPLAINING PENSIONS
+
+- **Tool used:** ChatGPT (GPT-6)
+
+- **Original prompt:**  
+Explain pensions.
+
+- **Result:**  
+ChatGPT explained what pensions are, how retirement contributions work, and the different types of pensions. However, the explanation was more suitable for adults than young children.
+
+- **Improved prompt:**  
+Explain the retirement system to my 9-year-old child in a meaningful, simple way that is suitable for their age. Use an everyday analogy and avoid complicated financial terms. After the explanation, answer the child's question: "Why doesn't Grandma work now?" Be warm and reassuring, and explain that retirement means she has stopped her job after many years of work, may receive retirement income, and can still enjoy life and contribute to the family in other ways.
+
+- **Result:**  
+ChatGPT explained retirement using the analogy of a tree growing over time. It then explained that Grandma had worked for many years and could now enjoy more free time with her family. It also reassured the child that Grandma remains important and useful even though she no longer goes to work.
+
+- **What made the difference:**  
+Specifying the child's age, the exact question, and the desired simple and reassuring tone helped produce an age-appropriate explanation that directly answered the child's concern.
+
+---
+
+# GENERAL CONCLUSION
+
+These three examples demonstrate that the quality of an AI response depends greatly on the quality of the prompt. Adding context, explaining the goal, identifying the audience, and specifying constraints makes the response more relevant, useful, and accurate.
