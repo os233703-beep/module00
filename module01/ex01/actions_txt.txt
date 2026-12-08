@@ -1,0 +1,12 @@
+Action | Owner | Deadline
+------------------------------------------------------------------------------------------------------------------------ | ---------------------- | ---------------------------------------------------------------------------
+Send short AUBE status update (where we are, risks, proposals) before the management committee | You | Within 3 days (before 9:00 AM)
+Schedule a call with Helena Brandt and confirm deliverable quantities (1,500 units for launch; +300 units 1 week after launch; 2,000 impossible for launch) | You | Within the next few days (before logistics deadline in 4 days)
+Confirm exact number of glass globes (1,500 or 1,800) to Aiko Nguyen before she loses the carrier's transport slot | You / Thomas Petit | Within 4 days (6 days from email sent 2 days ago)
+Clarify packaging printing deadline and whether Helena Brandt must approve the new logo files before printing, and inform Sofia Reyes | You | Immediately / Today
+Send 3D renders of the 3 lamps in matt brass finish to Helena Brandt | Sofia Reyes | Within 3 days (5 days from email sent 2 days ago)
+Update AUBE packaging files with Bazar Betelgeuse's new logo using BazarBetelgeuse_Guidelines_new.pdf | Sofia Reyes | Once printing deadline & approval process are confirmed (new logo launches in 10 days)
+Produce and deliver the 3 matt brass prototypes for Bazar Betelgeuse | Thomas Petit | Within 9 days (10 days from email sent yesterday)
+Book transport for the glass globes delivery once quantity is confirmed | Aiko Nguyen | Within 4 days
+Deliver 1,500 glass globes to the Light City site (plus 300 extra globes 1 week later if ordered) | Kofi Mensah (Santraginus Glass) | In 21 days (23 days from email sent 2 days ago)
+Assemble AUBE lamps (2 weeks) and transport to Bazar Betelgeuse's 35 shops (3 days) ahead of launch | Thomas Petit / Aiko Nguyen | Within 42 days (non-negotiable launch in 42 days / 45 days from email sent 3 days ago)
