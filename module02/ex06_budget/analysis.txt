@@ -1,0 +1,69 @@
+# HOUSEHOLD SPENDING ANALYSIS
+
+## 1. SPENDING BY CATEGORY
+
+| Category | 3 months ago (€) | 2 months ago (€) | Last month (€) | Total (€) |
+|-----------|--------------:|--------------:|------------:|----------:|
+| Housing (rent) | 2,050.00 | 2,050.00 | 2,050.00 | 6,150.00 |
+| Food (supermarkets and markets) | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport (parking, passes and fuel) | 224.40 | 268.80 | 224.40 | 717.60 |
+| Leisure (cinema, restaurants, activities, bookshop) | 232.00 | 342.90 | 72.00 | 646.90 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Utilities (electricity) | 95.40 | 102.10 | 88.60 | 286.10 |
+| Telecom (broadband and mobile plans) | 85.00 | 85.00 | 85.00 | 255.00 |
+| Education (school supplies and canteen) | 0.00 | 0.00 | 197.60 | 197.60 |
+| Subscriptions (StreamGalaxy, Babel Music, Galactic Prime) | 35.97 | 35.97 | 68.96 | 140.90 |
+| Fitness | 45.00 | 45.00 | 45.00 | 135.00 |
+| Health (pharmacy) | 23.80 | 0.00 | 15.40 | 39.20 |
+| Moving (boxes) | 0.00 | 0.00 | 54.90 | 54.90 |
+| **Total** | **3,496.52** | **3,911.37** | **3,614.46** | **11,022.35** |
+
+Average monthly spending over the three months: **€3,674.12**.
+
+## 2. ANOMALIES
+
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------:|---------|
+| 3 months ago, day 12 | DD STREAMGALAXY | 12.99 | Two identical charges appear on the same day. One may be a duplicate. |
+| 2 months ago, day 12 | DD STREAMGALAXY | 12.99 | Again, two identical charges appear on the same day. Check whether two subscriptions exist or whether one charge was duplicated. |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | 132.40 | Two identical supermarket payments appear on the same day. Check the receipts and bank records to confirm whether both purchases occurred. |
+
+These are suspected anomalies, not confirmed errors. The last month's StreamGalaxy charges were €15.99 and €12.99, so the subscription history should be checked before assuming that one account can be cancelled.
+
+## 3. SAVINGS
+
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|---------------------:|
+| Lower rent on Magrathea | (€2,050 - €1,650) × 12 | 4,800.00 |
+| Cancel Light City residence parking, if no longer needed | €60 × 12 | 720.00 |
+| Cancel Zaphod Fitness Club, if it is no longer convenient | €45 × 12 | 540.00 |
+| Resolve possible duplicate StreamGalaxy billing | €12.99 × 12, if one recurring charge is confirmed as unnecessary | 155.88 |
+| **Potential annual savings** | **Subject to the conditions above** | **6,215.88** |
+
+Additional action: review the €96 monthly Light City transport passes for two people. If they are no longer needed after moving, cancelling them could save a further **€1,152 per year**. This is not included in the savings total because replacement transport costs on Magrathea are unknown.
+
+## 4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------:|---------|
+| Rent | 1,650.00 | New rent, including charges |
+| Food | 665.72 | Average of the last three months |
+| Transport | 83.20 | Average fuel spending only; new local transport costs need checking |
+| Utilities | 95.37 | Based on recent electricity bills |
+| Insurance | 134.00 | Assumes existing policies continue |
+| Telecom | 85.00 | Broadband and two mobile plans |
+| Subscriptions | 46.97 | Recent monthly average; review duplicate StreamGalaxy charges |
+| Leisure | 215.63 | Recent monthly average |
+| Education | 65.87 | Based on last month's school expenses |
+| Fitness | 0.00 | Assumes Light City fitness membership is cancelled |
+| Health | 13.07 | Average pharmacy spending |
+| Light City parking | 0.00 | Assumes parking contract is cancelled |
+| Light City transport passes | 0.00 | Assumes passes are cancelled; replacement transport not included |
+| Moving costs | 0.00 | Excludes the one-off moving-box purchase |
+| **Total** | **3,054.83** | **Estimated monthly budget; replacement transport costs may increase this** |
+
+**Estimated household income:** €6,000 per month (€2,600 + €3,400).
+
+**Estimated monthly balance after the listed expenses:** €2,945.17.
+
+**Important assumptions:** The forecast uses historical averages for variable spending. It assumes the Light City parking and fitness expenses end, and that no replacement transport-pass cost is incurred. It does not include irregular expenses, savings goals, debt repayments, or unexpected moving costs. Confirm the new utility arrangements and transport costs before treating the balance as disposable income.
